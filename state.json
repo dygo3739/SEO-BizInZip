@@ -268,10 +268,10 @@
     },
     {
       "topic": "finding local contractors for outreach",
-      "uses": 4,
+      "uses": 5,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-10-24T12:30:06.377Z"
+      "lastRun": "2026-12-05T16:53:18.605Z"
     },
     {
       "topic": "how to target local businesses by industry",
@@ -289,6 +289,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-05T16:53:18.605Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-05T16:53:18.607Z"
+        },
+        {
+          "msg": "Topic: \"finding local contractors for outreach\" (used 4x before)",
+          "type": "info",
+          "time": "2026-12-05T16:53:18.609Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-05T16:53:18.609Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
+          "type": "info",
+          "time": "2026-12-05T16:53:18.609Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-05T16:53:19.246Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-05T16:53:19.246Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-05T16:53:19.246Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-05T16:53:19.247Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2026-12-05T16:53:19.370Z"
+        },
+        {
+          "msg": "Found 816 published posts",
+          "type": "info",
+          "time": "2026-12-05T16:53:19.394Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-05T16:53:19.395Z"
+        },
+        {
+          "msg": "  Posts (3): \"Finding Local Referral Partners Competitors\", \"Build Local Business Outreach List Fast\", \"Finding Local Competitors Referral Partners\"",
+          "type": "info",
+          "time": "2026-12-05T16:53:19.395Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary/Cold Outreach\", \"Glossary\", \"Glossary/Lead Qualification\"",
+          "type": "info",
+          "time": "2026-12-05T16:53:19.395Z"
+        },
+        {
+          "msg": "Writing article for \"finding local contractors for outreach\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-05T16:53:19.396Z"
+        }
+      ],
+      "topic": "finding local contractors for outreach",
+      "tierId": 4,
+      "keyword": "finding local contractors for outreach",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChivjS4h4PPMEf7xYQnSY\"}",
+      "finishedAt": "2026-12-05T16:53:19.501Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-04T16:42:12.094Z",
@@ -8832,92 +8918,6 @@
       "internalTermLinks": 0,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CeR51D6UrehQEVQaCrwyv\"}",
       "finishedAt": "2026-08-26T08:47:43.543Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-08-25T08:45:55.263Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-08-25T08:45:55.266Z"
-        },
-        {
-          "msg": "Topic: \"cold outreach tips for local businesses\" (used 2x before)",
-          "type": "info",
-          "time": "2026-08-25T08:45:55.270Z"
-        },
-        {
-          "msg": "Active tier: 3 — Competing (KD<=65, vol>=500)",
-          "type": "info",
-          "time": "2026-08-25T08:45:55.270Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
-          "type": "info",
-          "time": "2026-08-25T08:45:55.270Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-08-25T08:45:55.868Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-08-25T08:45:55.869Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-08-25T08:45:55.869Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-08-25T08:45:55.871Z"
-        },
-        {
-          "msg": "Found 51 glossary terms",
-          "type": "info",
-          "time": "2026-08-25T08:45:55.943Z"
-        },
-        {
-          "msg": "Found 685 published posts",
-          "type": "info",
-          "time": "2026-08-25T08:45:56.998Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-08-25T08:45:57.000Z"
-        },
-        {
-          "msg": "  Posts (3): \"How To Write A Cold Email To Local Businesses That Actually Gets Responses\", \"7 Local Business Prospecting Tips That Actually Work From A Sales Pro\", \"How To Cold Call Small Businesses A Step By Step Guide To Getting Through\"",
-          "type": "info",
-          "time": "2026-08-25T08:45:57.000Z"
-        },
-        {
-          "msg": "  Terms (3): \"Glossary/Cold Outreach\", \"Glossary\", \"Glossary/Zip Code Prospecting\"",
-          "type": "info",
-          "time": "2026-08-25T08:45:57.000Z"
-        },
-        {
-          "msg": "Writing article for \"cold outreach tips for local businesses\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-08-25T08:45:57.000Z"
-        }
-      ],
-      "topic": "cold outreach tips for local businesses",
-      "tierId": 3,
-      "keyword": "cold outreach tips for local businesses",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 3,
-      "internalTermLinks": 3,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CePB4TNFAUJGt3B645y2R\"}",
-      "finishedAt": "2026-08-25T08:45:57.203Z"
     }
   ]
 }
