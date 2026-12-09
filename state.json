@@ -9,10 +9,10 @@
     },
     {
       "topic": "how to build a B2B prospect list",
-      "uses": 5,
+      "uses": 6,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-10-28T14:56:10.729Z"
+      "lastRun": "2026-12-09T23:11:33.123Z"
     },
     {
       "topic": "local business prospecting tips",
@@ -289,6 +289,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-09T23:11:33.123Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.126Z"
+        },
+        {
+          "msg": "Topic: \"how to build a B2B prospect list\" (used 5x before)",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.128Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.128Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.128Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-09T23:11:33.754Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.754Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.754Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.756Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.920Z"
+        },
+        {
+          "msg": "Found 820 published posts",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.948Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.950Z"
+        },
+        {
+          "msg": "  Posts (3): \"How To Build A B2b Prospect List That Actually Converts\", \"Build Prospect List Bizinzip\", \"Lead List Vs Prospect List\"",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.950Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary/Prospect List\", \"Glossary/Contact List Building\", \"Glossary\"",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.950Z"
+        },
+        {
+          "msg": "Writing article for \"how to build a B2B prospect list\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-09T23:11:33.950Z"
+        }
+      ],
+      "topic": "how to build a B2B prospect list",
+      "tierId": 4,
+      "keyword": "how to build a B2B prospect list",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chrzp1UxqcFmL4Qpek643\"}",
+      "finishedAt": "2026-12-09T23:11:34.067Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-08T20:06:23.232Z",
@@ -8822,92 +8908,6 @@
       "internalTermLinks": 0,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CeZ2WpLmwgBVsczbn4Dy8\"}",
       "finishedAt": "2026-08-30T13:39:49.919Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-08-29T13:41:42.342Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-08-29T13:41:42.346Z"
-        },
-        {
-          "msg": "Topic: \"sales territory mapping by zip code\" (used 2x before)",
-          "type": "info",
-          "time": "2026-08-29T13:41:42.349Z"
-        },
-        {
-          "msg": "Active tier: 3 — Competing (KD<=65, vol>=500)",
-          "type": "info",
-          "time": "2026-08-29T13:41:42.349Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
-          "type": "info",
-          "time": "2026-08-29T13:41:42.349Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-08-29T13:41:42.966Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-08-29T13:41:42.966Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-08-29T13:41:42.966Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-08-29T13:41:42.968Z"
-        },
-        {
-          "msg": "Found 0 glossary terms",
-          "type": "info",
-          "time": "2026-08-29T13:41:43.286Z"
-        },
-        {
-          "msg": "Found 0 published posts",
-          "type": "info",
-          "time": "2026-08-29T13:41:43.289Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-08-29T13:41:43.289Z"
-        },
-        {
-          "msg": "  Posts (0): none",
-          "type": "info",
-          "time": "2026-08-29T13:41:43.289Z"
-        },
-        {
-          "msg": "  Terms (0): none",
-          "type": "info",
-          "time": "2026-08-29T13:41:43.289Z"
-        },
-        {
-          "msg": "Writing article for \"sales territory mapping by zip code\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-08-29T13:41:43.290Z"
-        }
-      ],
-      "topic": "sales territory mapping by zip code",
-      "tierId": 3,
-      "keyword": "sales territory mapping by zip code",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 0,
-      "internalTermLinks": 0,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CeX8rGqgxPrtrPjtfe6aC\"}",
-      "finishedAt": "2026-08-29T13:41:43.525Z"
     }
   ]
 }
