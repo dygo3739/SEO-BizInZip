@@ -37,10 +37,10 @@
     },
     {
       "topic": "how insurance agents find new clients",
-      "uses": 5,
+      "uses": 6,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-11-01T14:49:41.153Z"
+      "lastRun": "2026-12-13T23:34:42.139Z"
     },
     {
       "topic": "real estate prospecting by zip code",
@@ -289,6 +289,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-13T23:34:42.139Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.142Z"
+        },
+        {
+          "msg": "Topic: \"how insurance agents find new clients\" (used 5x before)",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.145Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.145Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.146Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-13T23:34:42.636Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.636Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.636Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.638Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.872Z"
+        },
+        {
+          "msg": "Found 824 published posts",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.914Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.916Z"
+        },
+        {
+          "msg": "  Posts (3): \"How Insurance Agents Find New Clients 8 Proven Strategies That Work\", \"How To Find Local Business Leads 7 Proven Strategies That Actually Work\", \"How To Find Small Business Contact Information 7 Proven Methods That Work\"",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.916Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary\", \"Glossary/Lead Qualification\", \"Glossary/Cold Email\"",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.916Z"
+        },
+        {
+          "msg": "Writing article for \"how insurance agents find new clients\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-13T23:34:42.916Z"
+        }
+      ],
+      "topic": "how insurance agents find new clients",
+      "tierId": 4,
+      "keyword": "how insurance agents find new clients",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chzbp4EGvqv8uV5kvzBHF\"}",
+      "finishedAt": "2026-12-13T23:34:42.977Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-12T23:48:46.513Z",
@@ -8822,92 +8908,6 @@
       "internalTermLinks": 3,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CegXG7rxo64SjDrbsg8ip\"}",
       "finishedAt": "2026-09-03T12:40:57.921Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-02T12:38:07.492Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-02T12:38:07.495Z"
-        },
-        {
-          "msg": "Topic: \"D7 Lead Finder vs BizInZip\" (used 2x before)",
-          "type": "info",
-          "time": "2026-09-02T12:38:07.499Z"
-        },
-        {
-          "msg": "Active tier: 3 — Competing (KD<=65, vol>=500)",
-          "type": "info",
-          "time": "2026-09-02T12:38:07.499Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
-          "type": "info",
-          "time": "2026-09-02T12:38:07.499Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-02T12:38:07.948Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-02T12:38:07.948Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-02T12:38:07.948Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-02T12:38:07.951Z"
-        },
-        {
-          "msg": "Found 0 published posts",
-          "type": "info",
-          "time": "2026-09-02T12:38:09.009Z"
-        },
-        {
-          "msg": "Found 0 glossary terms",
-          "type": "info",
-          "time": "2026-09-02T12:38:09.011Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-02T12:38:09.011Z"
-        },
-        {
-          "msg": "  Posts (0): none",
-          "type": "info",
-          "time": "2026-09-02T12:38:09.011Z"
-        },
-        {
-          "msg": "  Terms (0): none",
-          "type": "info",
-          "time": "2026-09-02T12:38:09.011Z"
-        },
-        {
-          "msg": "Writing article for \"D7 Lead Finder vs BizInZip\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-02T12:38:09.012Z"
-        }
-      ],
-      "topic": "D7 Lead Finder vs BizInZip",
-      "tierId": 3,
-      "keyword": "D7 Lead Finder vs BizInZip",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 0,
-      "internalTermLinks": 0,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CeedEmZjZ9TEAdsmyCKTp\"}",
-      "finishedAt": "2026-09-02T12:38:09.208Z"
     }
   ]
 }
