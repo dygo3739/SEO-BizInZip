@@ -72,10 +72,10 @@
     },
     {
       "topic": "plumber leads by zip code",
-      "uses": 5,
+      "uses": 6,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-11-06T15:45:56.089Z"
+      "lastRun": "2026-12-18T14:46:56.052Z"
     },
     {
       "topic": "auto repair shop leads for sales reps",
@@ -289,6 +289,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-18T14:46:56.052Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.055Z"
+        },
+        {
+          "msg": "Topic: \"plumber leads by zip code\" (used 5x before)",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.058Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.058Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.058Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-18T14:46:56.670Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.670Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.670Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.672Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.841Z"
+        },
+        {
+          "msg": "Found 829 published posts",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.876Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.877Z"
+        },
+        {
+          "msg": "  Posts (3): \"How To Find Local Business Leads By Zip Code Before Your Competition Does\", \"Healthcare Business Leads Zip Code\", \"Real Estate Agency Leads Zip Code\"",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.877Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary/Zip Code Prospecting\", \"Glossary\", \"Glossary/Lead Qualification\"",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.878Z"
+        },
+        {
+          "msg": "Writing article for \"plumber leads by zip code\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-18T14:46:56.878Z"
+        }
+      ],
+      "topic": "plumber leads by zip code",
+      "tierId": 4,
+      "keyword": "plumber leads by zip code",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9NcQMRXhXU1K2YNWiCg\"}",
+      "finishedAt": "2026-12-18T14:46:57.079Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-17T14:56:24.683Z",
@@ -8822,92 +8908,6 @@
       "internalTermLinks": 3,
       "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CeqzPSL633y6BoPwtxnnM\"}",
       "finishedAt": "2026-09-08T12:42:02.316Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-07T14:04:37.765Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-07T14:04:37.768Z"
-        },
-        {
-          "msg": "Topic: \"how to find local business contacts without a data subscription\" (used 2x before)",
-          "type": "info",
-          "time": "2026-09-07T14:04:37.771Z"
-        },
-        {
-          "msg": "Active tier: 3 — Competing (KD<=65, vol>=500)",
-          "type": "info",
-          "time": "2026-09-07T14:04:37.771Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
-          "type": "info",
-          "time": "2026-09-07T14:04:37.771Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-07T14:04:38.201Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-07T14:04:38.201Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-07T14:04:38.201Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-07T14:04:38.203Z"
-        },
-        {
-          "msg": "Found 0 published posts",
-          "type": "info",
-          "time": "2026-09-07T14:04:38.451Z"
-        },
-        {
-          "msg": "Found 0 glossary terms",
-          "type": "info",
-          "time": "2026-09-07T14:04:38.453Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-07T14:04:38.454Z"
-        },
-        {
-          "msg": "  Posts (0): none",
-          "type": "info",
-          "time": "2026-09-07T14:04:38.454Z"
-        },
-        {
-          "msg": "  Terms (0): none",
-          "type": "info",
-          "time": "2026-09-07T14:04:38.454Z"
-        },
-        {
-          "msg": "Writing article for \"how to find local business contacts without a data subscription\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-07T14:04:38.454Z"
-        }
-      ],
-      "topic": "how to find local business contacts without a data subscription",
-      "tierId": 3,
-      "keyword": "how to find local business contacts without a data subscription",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 0,
-      "internalTermLinks": 0,
-      "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CepCstAGs9FPKg8WGQGy4\"}",
-      "finishedAt": "2026-09-07T14:04:38.630Z"
     }
   ]
 }
