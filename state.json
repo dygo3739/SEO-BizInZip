@@ -128,10 +128,10 @@
     },
     {
       "topic": "how to build a sales territory prospect list",
-      "uses": 5,
+      "uses": 6,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-11-14T14:52:11.130Z"
+      "lastRun": "2026-12-26T14:45:18.401Z"
     },
     {
       "topic": "local business data for sales teams",
@@ -289,6 +289,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-26T14:45:18.401Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-26T14:45:18.404Z"
+        },
+        {
+          "msg": "Topic: \"how to build a sales territory prospect list\" (used 5x before)",
+          "type": "info",
+          "time": "2026-12-26T14:45:18.406Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-26T14:45:18.406Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
+          "type": "info",
+          "time": "2026-12-26T14:45:18.407Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-26T14:45:18.957Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-26T14:45:18.957Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-26T14:45:18.958Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-26T14:45:18.959Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2026-12-26T14:45:19.042Z"
+        },
+        {
+          "msg": "Found 837 published posts",
+          "type": "info",
+          "time": "2026-12-26T14:45:19.056Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-26T14:45:19.057Z"
+        },
+        {
+          "msg": "  Posts (3): \"How To Build A B2b Prospect List That Actually Converts\", \"Build Prospect List Bizinzip\", \"Lead List Vs Prospect List\"",
+          "type": "info",
+          "time": "2026-12-26T14:45:19.058Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary/Prospect List\", \"Glossary/B2b Sales\", \"Glossary/Outbound Sales\"",
+          "type": "info",
+          "time": "2026-12-26T14:45:19.058Z"
+        },
+        {
+          "msg": "Writing article for \"how to build a sales territory prospect list\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-26T14:45:19.058Z"
+        }
+      ],
+      "topic": "how to build a sales territory prospect list",
+      "tierId": 4,
+      "keyword": "how to build a sales territory prospect list",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQWxWfVFC6gFvT7sh6Ki\"}",
+      "finishedAt": "2026-12-26T14:45:19.174Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-25T15:32:05.893Z",
@@ -8822,92 +8908,6 @@
       "internalTermLinks": 0,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011Cf7BMaSXQ9zFArSMECCi2\"}",
       "finishedAt": "2026-09-16T13:14:46.881Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-15T13:17:26.195Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-15T13:17:26.199Z"
-        },
-        {
-          "msg": "Topic: \"how to find local business leads\" (used 3x before)",
-          "type": "info",
-          "time": "2026-09-15T13:17:26.202Z"
-        },
-        {
-          "msg": "Active tier: 3 — Competing (KD<=65, vol>=500)",
-          "type": "info",
-          "time": "2026-09-15T13:17:26.202Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
-          "type": "info",
-          "time": "2026-09-15T13:17:26.202Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-15T13:17:26.680Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-15T13:17:26.680Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-15T13:17:26.680Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-15T13:17:26.682Z"
-        },
-        {
-          "msg": "Found 51 glossary terms",
-          "type": "info",
-          "time": "2026-09-15T13:17:27.045Z"
-        },
-        {
-          "msg": "Found 705 published posts",
-          "type": "info",
-          "time": "2026-09-15T13:17:27.053Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-15T13:17:27.056Z"
-        },
-        {
-          "msg": "  Posts (3): \"How To Find Local Business Leads 7 Proven Strategies That Actually Work\", \"How To Find Local Business Leads By Zip Code Before Your Competition Does\", \"How To Organize Business Leads To Csv Format Complete Guide For Sales Teams\"",
-          "type": "info",
-          "time": "2026-09-15T13:17:27.056Z"
-        },
-        {
-          "msg": "  Terms (3): \"Glossary/Google Business Profile\", \"Glossary\", \"Glossary/Zip Code Prospecting\"",
-          "type": "info",
-          "time": "2026-09-15T13:17:27.056Z"
-        },
-        {
-          "msg": "Writing article for \"how to find local business leads\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-15T13:17:27.056Z"
-        }
-      ],
-      "topic": "how to find local business leads",
-      "tierId": 3,
-      "keyword": "how to find local business leads",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 3,
-      "internalTermLinks": 3,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011Cf5HkVRjde4A5w6pQM2qk\"}",
-      "finishedAt": "2026-09-15T13:17:27.235Z"
     }
   ]
 }
