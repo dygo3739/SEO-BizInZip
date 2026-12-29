@@ -149,10 +149,10 @@
     },
     {
       "topic": "how to cold call small businesses",
-      "uses": 5,
+      "uses": 6,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-11-17T17:28:01.986Z"
+      "lastRun": "2026-12-29T16:17:43.657Z"
     },
     {
       "topic": "email prospecting for insurance agents",
@@ -289,6 +289,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-29T16:17:43.657Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-29T16:17:43.660Z"
+        },
+        {
+          "msg": "Topic: \"how to cold call small businesses\" (used 5x before)",
+          "type": "info",
+          "time": "2026-12-29T16:17:43.663Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-29T16:17:43.663Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
+          "type": "info",
+          "time": "2026-12-29T16:17:43.663Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-29T16:17:44.192Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-29T16:17:44.192Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-29T16:17:44.192Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-29T16:17:44.194Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2026-12-29T16:17:44.358Z"
+        },
+        {
+          "msg": "Found 840 published posts",
+          "type": "info",
+          "time": "2026-12-29T16:17:44.389Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-29T16:17:44.391Z"
+        },
+        {
+          "msg": "  Posts (3): \"How To Cold Call Small Businesses A Step By Step Guide To Getting Through\", \"How To Write A Cold Email To Local Businesses That Actually Gets Responses\", \"8 Cheap Alternatives To Zoominfo That Small Businesses Actually Use In 2024\"",
+          "type": "info",
+          "time": "2026-12-29T16:17:44.391Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary\", \"Glossary/Lead Qualification\", \"Glossary/Cold Email\"",
+          "type": "info",
+          "time": "2026-12-29T16:17:44.391Z"
+        },
+        {
+          "msg": "Writing article for \"how to cold call small businesses\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-29T16:17:44.391Z"
+        }
+      ],
+      "topic": "how to cold call small businesses",
+      "tierId": 4,
+      "keyword": "how to cold call small businesses",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWKS2q5YaztQrMMBFW6d\"}",
+      "finishedAt": "2026-12-29T16:17:44.554Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-28T18:44:27.583Z",
@@ -8822,92 +8908,6 @@
       "internalTermLinks": 0,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CfCngDbmoxaTJGWZAKKXZ\"}",
       "finishedAt": "2026-09-19T12:20:56.729Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-18T12:47:51.741Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-18T12:47:51.745Z"
-        },
-        {
-          "msg": "Topic: \"how to find small business contact information\" (used 3x before)",
-          "type": "info",
-          "time": "2026-09-18T12:47:51.748Z"
-        },
-        {
-          "msg": "Active tier: 3 — Competing (KD<=65, vol>=500)",
-          "type": "info",
-          "time": "2026-09-18T12:47:51.748Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
-          "type": "info",
-          "time": "2026-09-18T12:47:51.748Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-18T12:47:52.367Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-18T12:47:52.368Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-18T12:47:52.368Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-18T12:47:52.370Z"
-        },
-        {
-          "msg": "Found 0 glossary terms",
-          "type": "info",
-          "time": "2026-09-18T12:47:52.463Z"
-        },
-        {
-          "msg": "Found 0 published posts",
-          "type": "info",
-          "time": "2026-09-18T12:47:52.465Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-18T12:47:52.465Z"
-        },
-        {
-          "msg": "  Posts (0): none",
-          "type": "info",
-          "time": "2026-09-18T12:47:52.465Z"
-        },
-        {
-          "msg": "  Terms (0): none",
-          "type": "info",
-          "time": "2026-09-18T12:47:52.465Z"
-        },
-        {
-          "msg": "Writing article for \"how to find small business contact information\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-18T12:47:52.466Z"
-        }
-      ],
-      "topic": "how to find small business contact information",
-      "tierId": 3,
-      "keyword": "how to find small business contact information",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 0,
-      "internalTermLinks": 0,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CfAvvRir3feWrsNpptPjD\"}",
-      "finishedAt": "2026-09-18T12:47:52.764Z"
     }
   ]
 }
