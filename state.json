@@ -156,10 +156,10 @@
     },
     {
       "topic": "email prospecting for insurance agents",
-      "uses": 5,
+      "uses": 6,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-11-18T17:01:07.196Z"
+      "lastRun": "2026-12-30T15:52:45.550Z"
     },
     {
       "topic": "how to write a cold email to a local business",
@@ -289,6 +289,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-30T15:52:45.550Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-30T15:52:45.553Z"
+        },
+        {
+          "msg": "Topic: \"email prospecting for insurance agents\" (used 5x before)",
+          "type": "info",
+          "time": "2026-12-30T15:52:45.556Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-30T15:52:45.556Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
+          "type": "info",
+          "time": "2026-12-30T15:52:45.557Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-30T15:52:46.072Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-30T15:52:46.072Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-30T15:52:46.072Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-30T15:52:46.074Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2026-12-30T15:52:46.322Z"
+        },
+        {
+          "msg": "Found 841 published posts",
+          "type": "info",
+          "time": "2026-12-30T15:52:46.382Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-30T15:52:46.384Z"
+        },
+        {
+          "msg": "  Posts (3): \"How Insurance Agents Find New Clients 8 Proven Strategies That Work\", \"How To Write A Cold Email To Local Businesses That Actually Gets Responses\", \"7 Local Business Prospecting Tips That Actually Work From A Sales Pro\"",
+          "type": "info",
+          "time": "2026-12-30T15:52:46.384Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary/Cold Email\", \"Glossary/Sales Prospecting\", \"Glossary/Zip Code Prospecting\"",
+          "type": "info",
+          "time": "2026-12-30T15:52:46.384Z"
+        },
+        {
+          "msg": "Writing article for \"email prospecting for insurance agents\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-30T15:52:46.385Z"
+        }
+      ],
+      "topic": "email prospecting for insurance agents",
+      "tierId": 4,
+      "keyword": "email prospecting for insurance agents",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYBLX9K4TvospAwpELZr\"}",
+      "finishedAt": "2026-12-30T15:52:46.482Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-29T16:17:43.657Z",
@@ -8822,92 +8908,6 @@
       "internalTermLinks": 3,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CfEj9gfzQbMMjiREKKNfh\"}",
       "finishedAt": "2026-09-20T12:55:53.411Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-19T12:20:55.541Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-19T12:20:55.543Z"
-        },
-        {
-          "msg": "Topic: \"best ways to get business leads without a subscription\" (used 3x before)",
-          "type": "info",
-          "time": "2026-09-19T12:20:55.545Z"
-        },
-        {
-          "msg": "Active tier: 3 — Competing (KD<=65, vol>=500)",
-          "type": "info",
-          "time": "2026-09-19T12:20:55.545Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: finding local business contact info by zip code, B2B lead generation, and sales prospecting)...",
-          "type": "info",
-          "time": "2026-09-19T12:20:55.545Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 401) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-19T12:20:56.092Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-19T12:20:56.092Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-19T12:20:56.092Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-19T12:20:56.094Z"
-        },
-        {
-          "msg": "Found 0 published posts",
-          "type": "info",
-          "time": "2026-09-19T12:20:56.418Z"
-        },
-        {
-          "msg": "Found 0 glossary terms",
-          "type": "info",
-          "time": "2026-09-19T12:20:56.419Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-19T12:20:56.420Z"
-        },
-        {
-          "msg": "  Posts (0): none",
-          "type": "info",
-          "time": "2026-09-19T12:20:56.420Z"
-        },
-        {
-          "msg": "  Terms (0): none",
-          "type": "info",
-          "time": "2026-09-19T12:20:56.420Z"
-        },
-        {
-          "msg": "Writing article for \"best ways to get business leads without a subscription\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-19T12:20:56.420Z"
-        }
-      ],
-      "topic": "best ways to get business leads without a subscription",
-      "tierId": 3,
-      "keyword": "best ways to get business leads without a subscription",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 0,
-      "internalTermLinks": 0,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CfCngDbmoxaTJGWZAKKXZ\"}",
-      "finishedAt": "2026-09-19T12:20:56.729Z"
     }
   ]
 }
